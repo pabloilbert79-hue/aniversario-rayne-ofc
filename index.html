@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feliz Aniversário, Rayne 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #ffd1e6, #ff9ec7, #ff6fae);
+      color: white;
+      overflow-x: hidden;
+      min-height: 100vh;
+      position: relative;
+    }
+
+    .hearts {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      top: 0;
+      left: 0;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .heart {
+      position: absolute;
+      bottom: -50px;
+      color: rgba(255,255,255,0.35);
+      animation: subir 10s linear infinite;
+      font-size: 24px;
+    }
+
+    @keyframes subir {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      100% {
+        transform: translateY(-110vh) scale(1.5);
+        opacity: 0;
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      max-width: 950px;
+      margin: auto;
+      padding: 30px 20px 60px;
+      text-align: center;
+    }
+
+    .topo {
+      margin-top: 20px;
+      margin-bottom: 25px;
+    }
+
+    .topo h1 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 4.4rem;
+      color: #fff;
+      text-shadow: 0 0 18px rgba(255,255,255,0.45);
+      margin-bottom: 10px;
+    }
+
+    .topo p {
+      font-size: 1.2rem;
+      opacity: 0.95;
+    }
+
+    .foto-box {
+      margin: 35px auto 30px;
+      width: 100%;
+      max-width: 400px;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 18px 50px rgba(0,0,0,0.28);
+      border: 4px solid rgba(255,255,255,0.35);
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+    }
+
+    .foto-box:hover {
+      transform: scale(1.02);
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+
+    .foto-box img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.14);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 28px;
+      padding: 42px 30px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.18);
+      margin-top: 20px;
+    }
+
+    .card h2 {
+      font-family: 'Great Vibes', cursive;
+      font-size: 3.2rem;
+      margin-bottom: 28px;
+      color: #fff;
+    }
+
+    .texto {
+      font-size: 1.35rem;
+      line-height: 2.1;
+      font-weight: 400;
+      text-align: center;
+      color: #fff;
+      max-width: 840px;
+      margin: 0 auto;
+    }
+
+    .texto p {
+      margin-bottom: 26px;
+    }
+
+    .destaque {
+      font-weight: 700;
+      color: #fff2f8;
+      text-shadow: 0 0 10px rgba(255,255,255,0.18);
+    }
+
+    .contador-box {
+      margin-top: 38px;
+      padding: 24px;
+      border-radius: 24px;
+      background: rgba(255,255,255,0.10);
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .contador-box h3 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+
+    .contador {
+      font-size: 1.3rem;
+      font-weight: 600;
+      line-height: 1.8;
+    }
+
+    .botoes {
+      margin-top: 35px;
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .botao {
+      display: inline-block;
+      padding: 16px 30px;
+      border-radius: 999px;
+      background: white;
+      color: #ff3f8f;
+      text-decoration: none;
+      font-weight: 700;
+      transition: 0.25s ease;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.16);
+      font-size: 1rem;
+    }
+
+    .botao:hover {
+      transform: translateY(-4px) scale(1.03);
+    }
+
+    .rodape {
+      margin-top: 42px;
+      font-size: 1rem;
+      opacity: 0.95;
+    }
+
+    @media (max-width: 768px) {
+      .topo h1 {
+        font-size: 3.2rem;
+      }
+
+      .card h2 {
+        font-size: 2.5rem;
+      }
+
+      .texto {
+        font-size: 1.12rem;
+        line-height: 1.95;
+      }
+
+      .contador {
+        font-size: 1.1rem;
+      }
+
+      .foto-box {
+        max-width: 320px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <div class="container">
+    <div class="topo">
+      <h1>Feliz Aniversário, Rayne 💖</h1>
+      <p>Hoje o dia ficou mais bonito, porque é o seu dia.</p>
+    </div>
+
+    <div class="foto-box">
+      <img src="rayne.png" alt="Foto especial da Rayne">
+    </div>
+
+    <div class="card">
+      <h2>Uma homenagem pra você</h2>
+
+      <div class="texto">
+        <p>
+          Hoje não é só mais uma data no calendário. Hoje é o dia de alguém que, com o tempo,
+          se tornou uma presença muito especial pra mim.
+        </p>
+
+        <p>
+          Já faz mais de <span class="destaque">3 anos</span> que eu conheço você, e olhando pra trás,
+          eu percebo o quanto foi bom ter cruzado o caminho de alguém tão marcante assim.
+          Você é daquelas pessoas que deixam lembranças bonitas, que têm um jeito único
+          e que conseguem ser especiais até nos detalhes mais simples.
+        </p>
+
+        <p>
+          Ao longo desse tempo, eu gostei muito de poder fazer parte, mesmo que de pequenas formas,
+          de momentos da sua caminhada. Ter te ajudado com seu canal, com intro, com ideias
+          e com várias coisinhas foi algo que eu realmente fiz com carinho.
+          Porque, de verdade, sempre foi bom ver você evoluindo, brilhando e crescendo.
+        </p>
+
+        <p>
+          E hoje, nos seus <span class="destaque">20 anos</span>, eu queria te lembrar do quanto você merece viver coisas lindas.
+          Merece viver um novo ciclo cheio de paz, felicidade, amor, conquistas,
+          momentos leves e pessoas que saibam reconhecer o valor que você tem.
+        </p>
+
+        <p>
+          Você tem uma luz muito bonita. Tem um sorriso que chama atenção,
+          uma presença que marca e um jeito que não passa despercebido.
+          E talvez você nem imagine o quanto consegue ser admirada só sendo você.
+        </p>
+
+        <p>
+          Então hoje eu só quero que você aproveite seu dia do jeitinho que ele merece:
+          com alegria, carinho, sorrisos sinceros e muito amor ao seu redor.
+        </p>
+
+        <p>
+          <span class="destaque">Feliz aniversário, Rayne.</span><br>
+          Que seus 20 anos sejam lindos, inesquecíveis e tão especiais quanto você é. 💗
+        </p>
+      </div>
+
+      <div class="contador-box">
+        <h3>Há quanto tempo você é especial ✨</h3>
+        <div class="contador" id="contador"></div>
+      </div>
+
+      <div class="botoes">
+        <a class="botao" href="https://www.youtube.com/watch?v=y0wzDTutlmE" target="_blank">
+          🎵 Ouvir música especial
+        </a>
+      </div>
+
+      <div class="rodape">
+        Feito com carinho 💕
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function atualizarContador() {
+      const inicio = new Date("2022-04-04T00:00:00");
+      const agora = new Date();
+
+      let anos = agora.getFullYear() - inicio.getFullYear();
+      let meses = agora.getMonth() - inicio.getMonth();
+      let dias = agora.getDate() - inicio.getDate();
+
+      if (dias < 0) {
+        meses--;
+        const ultimoMes = new Date(agora.getFullYear(), agora.getMonth(), 0).getDate();
+        dias += ultimoMes;
+      }
+
+      if (meses < 0) {
+        anos--;
+        meses += 12;
+      }
+
+      document.getElementById("contador").innerHTML =
+        `${anos} anos, ${meses} meses e ${dias} dias desde 04/04/2022 💖`;
+    }
+
+    atualizarContador();
+
+    const hearts = document.getElementById("hearts");
+
+    for (let i = 0; i < 35; i++) {
+      const heart = document.createElement("div");
+      heart.classList.add("heart");
+      heart.innerHTML = "❤";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.animationDuration = (6 + Math.random() * 6) + "s";
+      heart.style.fontSize = (18 + Math.random() * 24) + "px";
+      heart.style.animationDelay = Math.random() * 5 + "s";
+      hearts.appendChild(heart);
+    }
+  </script>
+
+</body>
+</html>
